@@ -43140,10 +43140,19 @@
     {
       "day": "2026-11-28T00:00:00Z",
       "open_issues": 861,
-      "open_prs": 359,
+      "open_prs": 360,
+      "new_issues": 0,
+      "new_prs": 1,
+      "closed_issues": 2,
+      "closed_prs": 7
+    },
+    {
+      "day": "2026-11-29T00:00:00Z",
+      "open_issues": 859,
+      "open_prs": 353,
       "new_issues": 0,
       "new_prs": 0,
-      "closed_issues": 0,
+      "closed_issues": 1,
       "closed_prs": 0
     }
   ]

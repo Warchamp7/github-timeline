@@ -43163,6 +43163,15 @@
       "new_prs": 3,
       "closed_issues": 0,
       "closed_prs": 2
+    },
+    {
+      "day": "2026-12-01T00:00:00Z",
+      "open_issues": 861,
+      "open_prs": 356,
+      "new_issues": 1,
+      "new_prs": 0,
+      "closed_issues": 0,
+      "closed_prs": 0
     }
   ]
 }

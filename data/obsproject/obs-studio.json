@@ -43211,11 +43211,20 @@
     },
     {
       "day": "2026-12-06T00:00:00Z",
-      "open_issues": 865,
-      "open_prs": 363,
-      "new_issues": 0,
-      "new_prs": 0,
-      "closed_issues": 0,
+      "open_issues": 867,
+      "open_prs": 364,
+      "new_issues": 2,
+      "new_prs": 1,
+      "closed_issues": 1,
+      "closed_prs": 1
+    },
+    {
+      "day": "2026-12-07T00:00:00Z",
+      "open_issues": 867,
+      "open_prs": 364,
+      "new_issues": 1,
+      "new_prs": 1,
+      "closed_issues": 1,
       "closed_prs": 1
     }
   ]

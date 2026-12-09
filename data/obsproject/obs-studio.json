@@ -43229,12 +43229,21 @@
     },
     {
       "day": "2026-12-08T00:00:00Z",
-      "open_issues": 866,
-      "open_prs": 366,
-      "new_issues": 0,
-      "new_prs": 3,
-      "closed_issues": 0,
+      "open_issues": 867,
+      "open_prs": 369,
+      "new_issues": 1,
+      "new_prs": 6,
+      "closed_issues": 1,
       "closed_prs": 1
+    },
+    {
+      "day": "2026-12-09T00:00:00Z",
+      "open_issues": 869,
+      "open_prs": 369,
+      "new_issues": 3,
+      "new_prs": 1,
+      "closed_issues": 1,
+      "closed_prs": 0
     }
   ]
 }

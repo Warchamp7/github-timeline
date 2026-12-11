@@ -43248,11 +43248,20 @@
     {
       "day": "2026-12-10T00:00:00Z",
       "open_issues": 868,
-      "open_prs": 369,
+      "open_prs": 370,
       "new_issues": 0,
-      "new_prs": 0,
+      "new_prs": 1,
       "closed_issues": 1,
-      "closed_prs": 5
+      "closed_prs": 7
+    },
+    {
+      "day": "2026-12-11T00:00:00Z",
+      "open_issues": 868,
+      "open_prs": 364,
+      "new_issues": 1,
+      "new_prs": 1,
+      "closed_issues": 0,
+      "closed_prs": 0
     }
   ]
 }

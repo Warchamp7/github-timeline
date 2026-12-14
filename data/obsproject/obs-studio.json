@@ -41466,11 +41466,11 @@
     {
       "day": "2026-05-26T00:00:00Z",
       "open_issues": 761,
-      "open_prs": 352,
+      "open_prs": 351,
       "new_issues": 1,
-      "new_prs": 4,
+      "new_prs": 3,
       "closed_issues": 1,
-      "closed_prs": 7
+      "closed_prs": 6
     },
     {
       "day": "2026-05-27T00:00:00Z",
@@ -43279,6 +43279,15 @@
       "new_issues": 0,
       "new_prs": 0,
       "closed_issues": 2,
+      "closed_prs": 0
+    },
+    {
+      "day": "2026-12-14T00:00:00Z",
+      "open_issues": 870,
+      "open_prs": 358,
+      "new_issues": 2,
+      "new_prs": 1,
+      "closed_issues": 0,
       "closed_prs": 0
     }
   ]

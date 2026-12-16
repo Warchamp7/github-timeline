@@ -41844,11 +41844,11 @@
     {
       "day": "2026-07-07T00:00:00Z",
       "open_issues": 771,
-      "open_prs": 345,
+      "open_prs": 344,
       "new_issues": 1,
-      "new_prs": 3,
+      "new_prs": 2,
       "closed_issues": 1,
-      "closed_prs": 2
+      "closed_prs": 1
     },
     {
       "day": "2026-07-08T00:00:00Z",
@@ -41961,11 +41961,11 @@
     {
       "day": "2026-07-20T00:00:00Z",
       "open_issues": 773,
-      "open_prs": 354,
+      "open_prs": 355,
       "new_issues": 1,
-      "new_prs": 2,
+      "new_prs": 3,
       "closed_issues": 0,
-      "closed_prs": 1
+      "closed_prs": 2
     },
     {
       "day": "2026-07-21T00:00:00Z",
@@ -42231,11 +42231,11 @@
     {
       "day": "2026-08-19T00:00:00Z",
       "open_issues": 801,
-      "open_prs": 380,
+      "open_prs": 381,
       "new_issues": 3,
-      "new_prs": 1,
+      "new_prs": 2,
       "closed_issues": 0,
-      "closed_prs": 1
+      "closed_prs": 2
     },
     {
       "day": "2026-08-20T00:00:00Z",
@@ -43296,8 +43296,17 @@
       "open_prs": 358,
       "new_issues": 4,
       "new_prs": 2,
-      "closed_issues": 2,
-      "closed_prs": 1
+      "closed_issues": 3,
+      "closed_prs": 4
+    },
+    {
+      "day": "2026-12-16T00:00:00Z",
+      "open_issues": 870,
+      "open_prs": 354,
+      "new_issues": 0,
+      "new_prs": 0,
+      "closed_issues": 0,
+      "closed_prs": 0
     }
   ]
 }

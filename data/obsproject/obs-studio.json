@@ -27938,11 +27938,11 @@
     },
     {
       "day": "2022-04-14T00:00:00Z",
-      "open_issues": 495,
+      "open_issues": 493,
       "open_prs": 164,
-      "new_issues": 4,
+      "new_issues": 2,
       "new_prs": 2,
-      "closed_issues": 3,
+      "closed_issues": 1,
       "closed_prs": 4
     },
     {
@@ -43302,7 +43302,16 @@
     {
       "day": "2026-12-16T00:00:00Z",
       "open_issues": 870,
-      "open_prs": 354,
+      "open_prs": 355,
+      "new_issues": 0,
+      "new_prs": 1,
+      "closed_issues": 1,
+      "closed_prs": 5
+    },
+    {
+      "day": "2026-12-17T00:00:00Z",
+      "open_issues": 869,
+      "open_prs": 350,
       "new_issues": 0,
       "new_prs": 0,
       "closed_issues": 0,

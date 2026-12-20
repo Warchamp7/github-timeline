@@ -43328,9 +43328,18 @@
     },
     {
       "day": "2026-12-19T00:00:00Z",
+      "open_issues": 871,
+      "open_prs": 348,
+      "new_issues": 2,
+      "new_prs": 2,
+      "closed_issues": 1,
+      "closed_prs": 1
+    },
+    {
+      "day": "2026-12-20T00:00:00Z",
       "open_issues": 870,
-      "open_prs": 346,
-      "new_issues": 1,
+      "open_prs": 347,
+      "new_issues": 0,
       "new_prs": 0,
       "closed_issues": 0,
       "closed_prs": 0

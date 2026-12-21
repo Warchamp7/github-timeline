@@ -43337,11 +43337,20 @@
     },
     {
       "day": "2026-12-20T00:00:00Z",
-      "open_issues": 870,
+      "open_issues": 873,
+      "open_prs": 347,
+      "new_issues": 3,
+      "new_prs": 0,
+      "closed_issues": 2,
+      "closed_prs": 0
+    },
+    {
+      "day": "2026-12-21T00:00:00Z",
+      "open_issues": 871,
       "open_prs": 347,
       "new_issues": 0,
       "new_prs": 0,
-      "closed_issues": 0,
+      "closed_issues": 1,
       "closed_prs": 0
     }
   ]

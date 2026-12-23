@@ -43361,6 +43361,15 @@
       "new_prs": 2,
       "closed_issues": 1,
       "closed_prs": 0
+    },
+    {
+      "day": "2026-12-23T00:00:00Z",
+      "open_issues": 873,
+      "open_prs": 359,
+      "new_issues": 0,
+      "new_prs": 8,
+      "closed_issues": 0,
+      "closed_prs": 8
     }
   ]
 }

@@ -43374,11 +43374,20 @@
     {
       "day": "2026-12-24T00:00:00Z",
       "open_issues": 871,
-      "open_prs": 351,
+      "open_prs": 352,
       "new_issues": 0,
-      "new_prs": 3,
+      "new_prs": 4,
+      "closed_issues": 1,
+      "closed_prs": 4
+    },
+    {
+      "day": "2026-12-25T00:00:00Z",
+      "open_issues": 870,
+      "open_prs": 349,
+      "new_issues": 0,
+      "new_prs": 1,
       "closed_issues": 0,
-      "closed_prs": 2
+      "closed_prs": 0
     }
   ]
 }

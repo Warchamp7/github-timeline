@@ -43391,12 +43391,21 @@
     },
     {
       "day": "2026-12-26T00:00:00Z",
-      "open_issues": 871,
-      "open_prs": 351,
-      "new_issues": 1,
-      "new_prs": 0,
+      "open_issues": 872,
+      "open_prs": 353,
+      "new_issues": 2,
+      "new_prs": 2,
       "closed_issues": 1,
-      "closed_prs": 0
+      "closed_prs": 1
+    },
+    {
+      "day": "2026-12-27T00:00:00Z",
+      "open_issues": 871,
+      "open_prs": 352,
+      "new_issues": 0,
+      "new_prs": 0,
+      "closed_issues": 0,
+      "closed_prs": 1
     }
   ]
 }
